@@ -1,0 +1,11 @@
+SkyWings Virtual Airlines was founded in 2021.  
+We operate Airbus A320, Boeing 737, and Embraer E175.  
+Pilots can join via our Discord server and file flights using the VA system.  
+Our main hub airports are KLAX, EGLL, and OMDB.  
+Customer support email: support@skywingsva.org  
+
+Our flight operations include scheduled flights, charter flights, and training sessions.  
+Members earn points for flying routes and completing missions.  
+We provide live flight tracking through GeoFS and integrate with virtual ATC services.  
+All pilots must follow our safety and communication procedures strictly.  
+Our community is active and supportive, hosting weekly events and competitions.
